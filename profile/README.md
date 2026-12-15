@@ -9,3 +9,14 @@ My approach to AI enablement: • Business-led strategy: executive discovery, us
 I completed the UC Berkeley Haas CTO Program and an MS in Engineering Management & Leadership at the University of San Diego, both focused on AI strategy in business. I'm also building Herd, a local-LLM inference manager with a governance gateway for engineering firms.
 
 I'm open to Director-level roles in AI enablement and strategy.
+
+### Recent activity
+
+<a href="https://chadjosewski.github.io/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://chadjosewski.github.io/activity-dark.svg">
+    <img alt="Commits per week across my repositories, stacked by repository. Select for the interactive version." src="https://chadjosewski.github.io/activity-light.svg" width="840">
+  </picture>
+</a>
+
+Private repositories are counted together and not named. [Explore the interactive version](https://chadjosewski.github.io/).
