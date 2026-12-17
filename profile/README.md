@@ -6,7 +6,7 @@ Previously, I built a financial-services machine-learning division that cut a fi
 
 My approach to AI enablement: • Business-led strategy: executive discovery, use-case prioritization, build-versus-buy decisions, and roadmaps leaders can fund • Governance that enables: responsible AI frameworks, testing and evaluation, access controls, audit trails, and human approval across hybrid cloud and local models • Lasting adoption: hands-on training and workshops, backed by 15 years of university teaching at MIT, NYU, and Academy of Art University • Practical delivery: I build the prototypes myself, including agentic workflows, RAG pipelines, and MCP integrations, so roadmaps rest on what works
 
-I completed the UC Berkeley Haas CTO Program and an MS in Engineering Management & Leadership at the University of San Diego, both focused on AI strategy in business. I'm also building Herd, a local-LLM inference manager with a governance gateway for engineering firms.
+I completed the UC Berkeley Haas CTO Program and an MS in Engineering Management & Leadership at the University of San Diego, both focused on AI strategy in business. I'm also building Ion, a local-LLM inference manager with a governance gateway for engineering firms.
 
 I'm open to Director-level roles in AI enablement and strategy.
 
