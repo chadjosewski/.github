@@ -11,7 +11,7 @@ I'm a forward deployed AI engineer, and I write the code. I build agents, retrie
 | [Character Creator 5 MCP server](https://github.com/chadjosewski/cc5-mcp-server) | An MCP server that lets an LLM drive Character Creator 5, with batch pipeline tools | TypeScript, MCP SDK, Python bridge | 1,890 TypeScript and 1,193 Python tests |
 | [Golden Hour agents](https://aia-portfolio.cjosewski.workers.dev/projects/golden-hour) | Agents around a VR triage simulator in Unreal Engine: a CrewAI crew, evaluator-refiner pipelines, a ledger-driven narrator, a goal-driven coding agent and an adversarial QA agent | Python, CrewAI, Claude, Unreal Engine MCP | Each repository commits its recorded runs and charts; the QA agent found a level with no fall containment |
 
-Each project page on the [portfolio](https://aia-portfolio.cjosewski.workers.dev/) has the architecture, charts and limits. The [blog](https://aia-portfolio.cjosewski.workers.dev/#blog) has the lessons, including the ones where a judge or an agent got it wrong.
+Each project page on the [portfolio](https://aia-portfolio.cjosewski.workers.dev/) has the architecture, charts and limits. The [blog](https://aia-portfolio.cjosewski.workers.dev/#blogs) has the lessons, including the ones where a judge or an agent got it wrong.
 
 ### What I work with
 
