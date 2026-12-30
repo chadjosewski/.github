@@ -1,23 +1,27 @@
-I'm a forward deployed AI engineer. I work with the people who will use an AI system, map their real workflow, build the system inside the tools they already use, measure it, and stay through launch until it works.
+I'm a forward deployed AI engineer, and I write the code. I build agents, retrieval, evaluation and local-model systems with the team that will use them, measure them, and stay through launch until they work. The systems run on a hybrid of cloud and local models.
 
-**What I build:** agentic workflows with human approval, retrieval (RAG) over technical documentation, MCP integrations, evaluation with synthetic data and calibrated LLM judges, and local inference on hybrid cloud and local models.
+### Flagship systems
 
-### Selected work
+| Project | What I built | Stack | Measured result |
+| --- | --- | --- | --- |
+| [Engineering contract review](https://github.com/chadjosewski/aia-mp2-contracts) | Synthetic agreements with known answers, failure labels, a correction loop and a hardened review API with tracing | Python, FastAPI, Docker, GitHub Actions, Langfuse; Gemma 4 and Qwen3.6 on a local OpenAI-compatible server | Median 3 ms rules-only, 4.0 s with the judge; 7 of 7 edge cases; 0.80 agreement on a blind human spot check |
+| [ion](https://github.com/chadjosewski/ion) | A desktop manager that downloads models and starts and supervises local inference servers | Rust, Tauri 2, React 19; llama.cpp (CUDA, Vulkan) and MLX | v0.3.0 released for Windows, macOS and Linux; CI runs 957 to 1,098 Rust tests and 738 frontend tests per platform |
+| [Bonsai retrieval benchmark](https://github.com/chadjosewski/aia-mp3-bonsai-rag) | Parsing, chunking, embedding and search settings compared on a 674-page technical book | Python, PyMuPDF, OpenAI embeddings, FAISS, BM25, hybrid search | Held-out MRR 0.932, Recall@5 1.000, 2.7 ms per search |
+| [Bonsai help Q&A evaluation](https://github.com/chadjosewski/aia-mp1-bonsai-qa) | Synthetic help questions, an LLM judge calibrated against human labels, and a correction loop | Python; Qwen3.5 on llama-server, Claude Sonnet as judge | Items passing all six quality checks: 3% before correction, 81% after |
+| [Character Creator 5 MCP server](https://github.com/chadjosewski/cc5-mcp-server) | An MCP server that lets an LLM drive Character Creator 5, with batch pipeline tools | TypeScript, MCP SDK, Python bridge | 1,890 TypeScript and 1,193 Python tests |
+| [Golden Hour agents](https://aia-portfolio.cjosewski.workers.dev/projects/golden-hour) | Agents around a VR triage simulator in Unreal Engine: a CrewAI crew, evaluator-refiner pipelines, a ledger-driven narrator, a goal-driven coding agent and an adversarial QA agent | Python, CrewAI, Claude, Unreal Engine MCP | Each repository commits its recorded runs and charts; the QA agent found a level with no fall containment |
 
-| Project | What it shows |
-| --- | --- |
-| [ion](https://github.com/chadjosewski/ion) | A desktop manager for local LLM inference servers (Rust, Tauri, React; llama.cpp and MLX). Released v0.3.0 for Windows, macOS and Linux · [project page](https://aia-portfolio.cjosewski.workers.dev/projects/ion) |
-| [Engineering contract review](https://github.com/chadjosewski/aia-mp2-contracts) | Synthetic agreements with known answers, failure labels, a correction loop and a FastAPI review service, all on local models · [project page](https://aia-portfolio.cjosewski.workers.dev/projects/contracts) |
-| [Bonsai book retrieval benchmark](https://github.com/chadjosewski/aia-mp3-bonsai-rag) | Chunking, embedding and search settings compared on a 674-page technical book: held-out MRR 0.932, Recall@5 1.000 · [project page](https://aia-portfolio.cjosewski.workers.dev/projects/bonsai-rag) |
-| [Bonsai help Q&A evaluation](https://github.com/chadjosewski/aia-mp1-bonsai-qa) | A judge calibrated against human labels and a correction loop that took items passing all six quality checks from 3% to 81% · [project page](https://aia-portfolio.cjosewski.workers.dev/projects/bonsai) |
-| [Character Creator 5 MCP server](https://github.com/chadjosewski/cc5-mcp-server) | An MCP server that lets an LLM drive Character Creator 5 through natural language · [project page](https://aia-portfolio.cjosewski.workers.dev/projects/characters) |
-| [Golden Hour](https://aia-portfolio.cjosewski.workers.dev/projects/golden-hour) | Agents around a VR triage simulator: a four-agent crew, retrieval for dialogue, a goal-driven coding agent and an adversarial QA agent |
+Each project page on the [portfolio](https://aia-portfolio.cjosewski.workers.dev/) has the architecture, charts and limits. The [blog](https://aia-portfolio.cjosewski.workers.dev/#blogs) has the lessons, including the ones where a judge or an agent got it wrong.
+
+### What I work with
+
+Python, Rust, TypeScript · FastAPI, Tauri, React · Claude and open-weight models (Gemma, Qwen, Llama) on llama.cpp and MLX · retrieval with FAISS, BM25 and hybrid search · CrewAI and MCP · LLM judges calibrated against human labels · Langfuse tracing · Docker and GitHub Actions · Unreal Engine and Blender
 
 ### Background
 
-My 30-year career runs from civil and environmental engineering through defense simulation, medical devices, finance, and AEC/GIS, taking systems from prototype to production. Most recently I brought agentic workflows into design, coding, deployment and business operations for a 25-engineer organization and its business staff, building them alongside the team. Before that, I built a financial-services machine-learning division that cut a five-day analyst workflow to ten minutes, built a medical-device company's XR/AI capability from zero, and architected the geospatial data platform behind the HoloLens work that became the U.S. Army's IVAS program. I have taught at MIT, NYU and Academy of Art University.
+Thirty years taking systems from prototype to production in defense simulation, medical devices, finance and AEC/GIS. Most recently I built agentic workflows for a 25-engineer organization alongside its engineers. Before that I built a financial-services machine-learning division that cut a five-day analyst workflow to ten minutes.
 
-I'm open to **Senior Forward Deployed Engineer** roles. [Portfolio](https://aia-portfolio.cjosewski.workers.dev/) · [LinkedIn](https://www.linkedin.com/in/chad-j-942b1713/)
+I'm open to **Senior Forward Deployed Engineer** roles. [Portfolio](https://aia-portfolio.cjosewski.workers.dev/) · [LinkedIn](https://www.linkedin.com/in/chad-j-942b1713/) · [Email](mailto:cjosewski@gmail.com)
 
 ### Recent activity
 
