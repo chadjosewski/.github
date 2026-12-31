@@ -22,7 +22,7 @@ Python, Rust, TypeScript · FastAPI, Tauri, React · Claude and open-weight mode
 
 Thirty years taking systems from prototype to production in defense and medical simulation, medical devices, finance and AEC/GIS.
 
-I'm open to **Senior Forward Deployed Engineer** roles. [Portfolio](https://aia-portfolio.cjosewski.workers.dev/) · [LinkedIn](https://www.linkedin.com/in/chad-j-942b1713/) · [Email](mailto:cjosewski@gmail.com)
+[Portfolio](https://aia-portfolio.cjosewski.workers.dev/) · [LinkedIn](https://www.linkedin.com/in/chad-j-942b1713/) · [Email](mailto:cjosewski@gmail.com)
 
 ### Recent activity
 
