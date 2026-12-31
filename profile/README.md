@@ -1,4 +1,4 @@
-AI engineer: I write the code, I build agents, retrieval, evaluation and local-model systems with the team that will use them, measure them, and stay through launch until they work. The systems run on a hybrid of cloud and local models.
+AI engineer that writes the code, builds agents, retrieval, evaluation and local-model systems with the teams use them, measure them, and stay through launch until they work.
 
 ### Flagship systems
 
@@ -20,7 +20,7 @@ Python, Rust, TypeScript · FastAPI, Tauri, React · Claude and open-weight mode
 
 ### Background
 
-Thirty years taking systems from prototype to production in defense simulation, medical devices, finance and AEC/GIS. Most recently I built agentic workflows for a 25-engineer organization alongside its engineers. Before that I built a financial-services machine-learning division that cut a five-day analyst workflow to ten minutes.
+Thirty years taking systems from prototype to production in defense and medical simulation, medical devices, finance and AEC/GIS.
 
 I'm open to **Senior Forward Deployed Engineer** roles. [Portfolio](https://aia-portfolio.cjosewski.workers.dev/) · [LinkedIn](https://www.linkedin.com/in/chad-j-942b1713/) · [Email](mailto:cjosewski@gmail.com)
 
