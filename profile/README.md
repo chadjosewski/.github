@@ -1,4 +1,4 @@
-AI engineer that writes the code, builds agents, retrieval, evaluation and local-model systems with the teams that use them, measure them, and stay through launch until they work.
+AI engineer that writes the code, builds agents, retrieval, evaluation and local-model systems with the teams that use them, measures them, and stays through launch until they work.
 
 ### Flagship systems
 
