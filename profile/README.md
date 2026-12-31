@@ -1,4 +1,4 @@
-I'm a forward deployed AI engineer, and I write the code. I build agents, retrieval, evaluation and local-model systems with the team that will use them, measure them, and stay through launch until they work. The systems run on a hybrid of cloud and local models.
+AI engineer: I write the code, I build agents, retrieval, evaluation and local-model systems with the team that will use them, measure them, and stay through launch until they work. The systems run on a hybrid of cloud and local models.
 
 ### Flagship systems
 
